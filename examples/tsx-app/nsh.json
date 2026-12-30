@@ -1,0 +1,11 @@
+{
+  "name": "tsx-app",
+  "id": "com.example.tsxapp",
+  "version": "1.0.0",
+  "build": 1,
+  "dependencies": {
+    "nsh-hex-converter": {
+      "path": "../.."
+    }
+  }
+}
